@@ -1,0 +1,11 @@
+{
+  "dataset_rows": 20699,
+  "total_features": 534,
+  "tabular_feature_count": 22,
+  "cnn_feature_count": 512,
+  "cnn_backbone": "torchvision.models.resnet18(weights=DEFAULT)",
+  "satellite_source": "ESA Copernicus Sentinel-2 (EOX cloudless mosaic)",
+  "primary_multimodal_model": "Multimodal_XGBoost_CNN",
+  "primary_baseline_model": "XGBoost_AQI_Predictor",
+  "date_trained": "2026-10-23 12:37:23"
+}

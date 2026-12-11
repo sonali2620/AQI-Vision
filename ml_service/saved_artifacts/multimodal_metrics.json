@@ -1,0 +1,22 @@
+{
+  "test_sample_count": 3747,
+  "baseline_model": {
+    "name": "XGBoost_AQI_Predictor",
+    "features_used": 22,
+    "mae": 9.477,
+    "rmse": 15.366,
+    "r2_score": 0.9469
+  },
+  "multimodal_model": {
+    "name": "Multimodal_XGBoost_CNN",
+    "features_used": 534,
+    "mae": 10.121,
+    "rmse": 15.871,
+    "r2_score": 0.9434
+  },
+  "evaluation_verdict": {
+    "mae_delta": 0.644,
+    "r2_delta": -0.0035,
+    "improvement_detected": false
+  }
+}

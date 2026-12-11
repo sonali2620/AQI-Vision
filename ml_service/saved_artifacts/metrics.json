@@ -1,0 +1,26 @@
+[
+  {
+    "model_name": "XGBoost_AQI_Predictor",
+    "sample_count": 3747,
+    "mae": 9.477,
+    "mse": 236.117,
+    "rmse": 15.366,
+    "r2_score": 0.9469
+  },
+  {
+    "model_name": "RandomForest_AQI_Predictor",
+    "sample_count": 3747,
+    "mae": 9.799,
+    "mse": 258.211,
+    "rmse": 16.069,
+    "r2_score": 0.9419
+  },
+  {
+    "model_name": "PyTorch_LSTM_AQI_Forecaster",
+    "sample_count": 3747,
+    "mae": 11.642,
+    "mse": 311.949,
+    "rmse": 17.662,
+    "r2_score": 0.9299
+  }
+]

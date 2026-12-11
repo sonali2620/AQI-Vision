@@ -1,0 +1,56 @@
+{
+  "dataset_rows": 20699,
+  "feature_count": 22,
+  "feature_names": [
+    "pm25",
+    "pm10",
+    "no",
+    "no2",
+    "nox",
+    "nh3",
+    "co",
+    "so2",
+    "o3",
+    "month",
+    "day_of_week",
+    "is_weekend",
+    "season",
+    "aqi_lag1",
+    "aqi_lag2",
+    "aqi_lag3",
+    "pm25_lag1",
+    "pm10_lag1",
+    "aqi_roll_mean_3d",
+    "aqi_roll_mean_7d",
+    "pm25_roll_mean_3d",
+    "pm10_roll_mean_3d"
+  ],
+  "pollutants": [
+    "pm25",
+    "pm10",
+    "no",
+    "no2",
+    "nox",
+    "nh3",
+    "co",
+    "so2",
+    "o3"
+  ],
+  "target": "aqi",
+  "primary_model": "XGBoost_AQI_Predictor",
+  "primary_version": "aqi_xgboost_v1.0",
+  "dl_model": "PyTorch_LSTM_AQI_Forecaster",
+  "explainability": [
+    "SHAP_TreeExplainer",
+    "LIME_TabularExplainer"
+  ],
+  "artifacts": {
+    "xgboost": "xgboost_model.joblib",
+    "random_forest": "rf_model.joblib",
+    "scaler": "scaler.joblib",
+    "shap": "shap_explainer.joblib",
+    "lime": "lime_explainer.joblib",
+    "metrics": "metrics.json"
+  },
+  "date_trained": "2026-09-26 22:15:42"
+}
